@@ -106,6 +106,9 @@
     .profile-info {
       flex: 1;
     }
+    .profile-card.active .profile-info {
+      font-size: 1.6rem;
+    }
 
     .profile-name {
       font-size: 1.8rem;
@@ -116,12 +119,58 @@
     }
 
     .profile-card.active .profile-name {
-      font-size: 2.5rem;
+      font-size: 4rem;
       color: #4facfe;
     }
 
     .profile-card.active {
       color: #ddd;
+    }
+
+    .profile-stats {
+      margin-top: 6px;
+      font-size: 0.95rem;
+      color: #cccccc;
+      letter-spacing: 0.5px;
+    }
+
+    .profile-card.active .profile-stats {
+      font-size: 1.6rem;
+    }
+    .profile-category{
+      color: #eaf824;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      justify-content: center;
+    }
+    .profile-category span{
+      color: #ffffff;
+      font-weight: normal;
+    }
+    .profile-card.active .profile-category{
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    .profile-card.active .profile-category span{
+      font-size: 1.5rem;
+      
+    }
+    .profile-puntos{
+      color: #4facfe;
+      font-weight: bold;
+    }
+    .profile-virtual{
+      color: #6f3b7b;
+    }
+    .data1{
+      color: #449943;
+    }
+    .data2{
+      color: #c73c3c;
+    }
+    .data3{
+      color: #2d9eab;
     }
 
     @media (max-width: 768px) {
@@ -130,80 +179,90 @@
           gap: 30px; 
       }
       .profile-card {
-      display: flex;
-      align-items: center;
-      gap: 30px;
-      padding: 30px 25px;
-      border-radius: 12px;
-      background: #1e1e1e;
-      
-      /* Aceleración por GPU para evitar parpadeos y temblores */
-      will-change: transform, filter, opacity;
-      backface-visibility: hidden;
-      transform: translateZ(0) scale(0.85);
-      
-      filter: grayscale(100%);
-      opacity: 0.4;
-      transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
-                  filter 0.4s ease, 
-                  opacity 0.4s ease;
-    }
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        padding: 30px 25px;
+        border-radius: 12px;
+        background: #1e1e1e;
+        
+        /* Aceleración por GPU para evitar parpadeos y temblores */
+        will-change: transform, filter, opacity;
+        backface-visibility: hidden;
+        transform: translateZ(0) scale(0.85);
+        
+        filter: grayscale(100%);
+        opacity: 0.4;
+        transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+                    filter 0.4s ease, 
+                    opacity 0.4s ease;
+      }
 
-    .profile-card:nth-child(even) {
-      flex-direction: row-reverse;
-    }
+      .profile-card:nth-child(even) {
+        flex-direction: row-reverse;
+      }
 
-    .profile-card.active {
-      transform: translateZ(0) scale(1.05);
-      filter: grayscale(0%);
-      opacity: 1;
-      background: 0;
-      box-shadow: 0 ;
-      color: #ddd;
-      margin: 0;
-    }
+      .profile-card.active {
+        transform: translateZ(0) scale(1.05);
+        filter: grayscale(0%);
+        opacity: 1;
+        background: 0;
+        box-shadow: 0 ;
+        color: #ddd;
+        margin: 0;
+      }
 
-    .profile-img {
-      width: 150px;
-      height: 150px;
-      border-radius: 12px;
-      
-      /* Muestra la foto completa sin recortar ningún borde */
-      object-fit: contain;
-      object-position: center center;
-      
-      /* Mantiene la aceleración fluida sin temblores */
-      will-change: transform;
-      transform: scale(0.85);
-      transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
-    }
+      .profile-img {
+        width: 150px;
+        height: 150px;
+        border-radius: 12px;
+        
+        /* Muestra la foto completa sin recortar ningún borde */
+        object-fit: contain;
+        object-position: center center;
+        
+        /* Mantiene la aceleración fluida sin temblores */
+        will-change: transform;
+        transform: scale(0.85);
+        transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+      }
 
-    .profile-card.active .profile-img {
-      width: 180px;
-      height: 180px;
-      object-fit: contain;
-      object-position: center center;
-      transform: scale(1);
-    }
+      .profile-card.active .profile-img {
+        width: 180px;
+        height: 180px;
+        object-fit: contain;
+        object-position: center center;
+        transform: scale(1);
+      }
 
-    .profile-info {
-      flex: 1;
-    }
+      .profile-card.active .profile-info, .profile-info ,.profile-card.active .profile-stats{
+        flex: 1;
+        font-size: 1.1rem;
+      }
 
-    .profile-name {
-      font-size: 1.8rem;
-      font-weight: bold;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-      transition: font-size 0.4s ease, color 0.4s ease;
-    }
+      .profile-name {
+        font-size: 1.8rem;
+        font-weight: bold;
+        text-transform: uppercase;
+        margin-bottom: 8px;
+        transition: font-size 0.4s ease, color 0.4s ease;
+      }
 
-    .profile-card.active .profile-name {
-      font-size: 2.5rem;
-      color: #4facfe;
-    }
+      .profile-card.active .profile-name {
+        font-size: 2.5rem;
+        color: #4facfe;
+      }
       .profile-card.active .profile-name {
         font-size: 1.8rem;
+      }
+      .profile-card.active .profile-category {
+        font-size: 1.1rem;
+      }
+      .profile-card.active .profile-category span{
+        font-size: 1rem;
+      }
+      .profile-card.active .profile-category{
+        gap: 2px;
       }
     }
   </style>
@@ -219,29 +278,35 @@
       <span style="font-size: 1.1rem; color: #3a668f;" id="aldo">Las fotos son referenciales y temporales hasta tener las oficiales</span></p>
     
     <div class="profile-card" id="edith" data-name="aldo">
-      <img class="profile-img" src="img/Aldo.webp" alt="Erika">
+      <img class="profile-img" src="img/Aldo.webp" alt="aldo">
       <div class="profile-info">
         <h2 class="profile-name">Aldo</h2>
-        <p>Categoria: B</p>
-        <span>Puntos: </span><span id="puntos-aldo">0</span>
+        <p class="profile-category">B <span id="neto-aldo">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-aldo" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-aldo">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-aldo"></div>
       </div>
     </div>
 
     <div class="profile-card" id="erika" data-name="edith">
-      <img class="profile-img" src="img/Edhit.webp" alt="Luis">
+      <img class="profile-img" src="img/Edith.webp" alt="Edith">
       <div class="profile-info">
         <h2 class="profile-name">Edith</h2>
-        <p>Categoria: Sub-C</p>
-        <span>Puntos: </span><span id="puntos-edith">0</span>
+        <p class="profile-category">Sub-C <span id="neto-edith">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-edith" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-edith">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-edith"></div>
       </div>
     </div>
 
     <div class="profile-card" id="jhon" data-name="erika">
-      <img class="profile-img" src="img/Erika.webp" alt="Santiago">
+      <img class="profile-img" src="img/Erika.webp" alt="Erika">
       <div class="profile-info">
         <h2 class="profile-name">Erika</h2>
-        <p>Categoria: C</p>
-        <span>Puntos: </span><span id="puntos-erika">0</span>
+        <p class="profile-category">C <span id="neto-erika">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-erika" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-erika">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-erika"></div>
       </div>
     </div>
 
@@ -249,143 +314,175 @@
       <img class="profile-img" src="img/Jhon.webp" alt="Jhon">
       <div class="profile-info">
         <h2 class="profile-name">Jhon</h2>
-        <p>Categoria: B</p>
-        <span>Puntos: </span><span id="puntos-jhon">0</span>
+        <p class="profile-category">B <span id="neto-jhon">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-jhon" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-jhon">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-jhon"></div>
       </div>
     </div>
 
     <div class="profile-card" id="jorge" data-name="joel">
-      <img class="profile-img" src="img/Joel.webp" alt="Jhon">
+      <img class="profile-img" src="img/Joel.webp" alt="Joel">
       <div class="profile-info">
         <h2 class="profile-name">Joel</h2>
-        <p>Categoria: Sub-B</p>
-        <span>Puntos: </span><span id="puntos-joel">0</span>
+        <p class="profile-category">Sub-B <span id="neto-joel">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-joel" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-joel">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-joel"></div>
       </div>
     </div>
 
     <div class="profile-card" id="juan" data-name="jorge">
-      <img class="profile-img" src="img/Jorge.webp" alt="Jhon">
+      <img class="profile-img" src="img/Jorge.webp" alt="jorge">
       <div class="profile-info">
         <h2 class="profile-name">Jorge</h2>
-        <p>Categoria: A</p>
-        <span>Puntos: </span><span id="puntos-jorge">0</span>
+        <p class="profile-category">A <span id="neto-jorge">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-jorge" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-jorge">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-jorge"></div>
       </div>
     </div>
 
     <div class="profile-card" id="lili" data-name="juan">
-      <img class="profile-img" src="img/Juan.webp" alt="Jhon">
+      <img class="profile-img" src="img/Juan.webp" alt="Juan">
       <div class="profile-info">
         <h2 class="profile-name">Juan</h2>
-        <p>Categoria: A</p>
-        <span>Puntos: </span><span id="puntos-juan">0</span>
+        <p class="profile-category">A <span id="neto-juan">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-juan" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-juan">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-juan"></div>
       </div>
     </div>
 
     <div class="profile-card" id="luis" data-name="lili">
-      <img class="profile-img" src="img/Lili.webp" alt="Jhon">
+      <img class="profile-img" src="img/Lili.webp" alt="Lili">
       <div class="profile-info">
         <h2 class="profile-name">Lili</h2>
-        <p>Categoria: Sub-C</p>
-        <span>Puntos: </span><span id="puntos-lili">0</span>
+        <p class="profile-category">Sub-C <span id="neto-lili">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-lili" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-lili">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-lili"></div>
       </div>
     </div>
 
     <div class="profile-card" id="matias" data-name="luis">
-      <img class="profile-img" src="img/Luis.webp" alt="Jhon">
+      <img class="profile-img" src="img/Luis.webp" alt="Luis">
       <div class="profile-info">
         <h2 class="profile-name">Luis</h2>
-        <p>Categoria: A</p>
-        <span>Puntos: </span><span id="puntos-luis">0</span>
+        <p class="profile-category">A <span id="neto-luis">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-luis" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-luis">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-luis"></div>
       </div>
     </div>
 
     <div class="profile-card" id="milen" data-name="matias">
-      <img class="profile-img" src="img/Matias.webp" alt="Jhon">
+      <img class="profile-img" src="img/Matias.webp" alt="Matias">
       <div class="profile-info">
         <h2 class="profile-name">Matias</h2>
-        <p>Categoria: A</p>
-        <span>Puntos: </span><span id="puntos-matias">0</span>
+        <p class="profile-category">A <span id="neto-matias">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-matias" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-matias">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-matias"></div>
       </div>
     </div>
 
     <div class="profile-card" id="pablo" data-name="milen">
-      <img class="profile-img" src="img/Milen.webp" alt="Jhon">
+      <img class="profile-img" src="img/Milen.webp" alt="Milen">
       <div class="profile-info">
         <h2 class="profile-name">Milen</h2>
-        <p>Categoria: Sub-C</p>
-        <span>Puntos: </span><span id="puntos-milen">0</span>
+        <p class="profile-category">Sub-C <span id="neto-milen">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-milen" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-milen">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-milen"></div>
       </div>
     </div>
 
     <div class="profile-card" id="roxana" data-name="pablo">
-      <img class="profile-img" src="img/Pablo.webp" alt="Jhon">
+      <img class="profile-img" src="img/Pablo.webp" alt="Pablo">
       <div class="profile-info">
         <h2 class="profile-name">Pablo</h2>
-        <p>Categoria: Sub-C</p>
-        <span>Puntos: </span><span id="puntos-pablo">0</span>
+        <p class="profile-category">Sub-C <span id="neto-pablo">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-pablo" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-pablo">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-pablo"></div>
       </div>
     </div>
 
     <div class="profile-card" id="santiago" data-name="roxana">
-      <img class="profile-img" src="img/Roxana.webp" alt="Jhon">
+      <img class="profile-img" src="img/Roxana.webp" alt="Roxana">
       <div class="profile-info">
         <h2 class="profile-name">Roxana</h2>
-        <p>Categoria: Sub-C</p>
-        <span>Puntos: </span><span id="puntos-roxana">0</span>
+        <p class="profile-category">Sub-C <span id="neto-roxana">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-roxana" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-roxana">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-roxana"></div>
       </div>
     </div>
 
     <div class="profile-card" id="tito" data-name="santiago">
-      <img class="profile-img" src="img/Santiago.webp" alt="Jhon">
+      <img class="profile-img" src="img/Santiago.webp" alt="Santiago">
       <div class="profile-info">
         <h2 class="profile-name">Santiago</h2>
-        <p>Categoria: Sub-B</p>
-        <span>Puntos: </span><span id="puntos-santiago">0</span>
+        <p class="profile-category">Sub-B <span id="neto-santiago">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-santiago" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-santiago">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-santiago"></div>
       </div>
     </div>
 
     <div class="profile-card" id="tomas" data-name="tito">
-      <img class="profile-img" src="img/Tito.webp" alt="Jhon">
+      <img class="profile-img" src="img/Tito.webp" alt="Tito">
       <div class="profile-info">
         <h2 class="profile-name">Tito</h2>
-        <p>Categoria: Sub-B</p>
-        <span>Puntos: </span><span id="puntos-tito">0</span>
+        <p class="profile-category">Sub-B <span id="neto-tito">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-tito" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-tito">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-tito"></div>
       </div>
     </div>
 
     <div class="profile-card" id="tomi" data-name="tomas">
-      <img class="profile-img" src="img/Tomas.webp" alt="Jhon">
+      <img class="profile-img" src="img/Tomas.webp" alt="Tomas">
       <div class="profile-info">
         <h2 class="profile-name">Tomas</h2>
-        <p>Categoria: C</p>
-        <span>Puntos: </span><span id="puntos-tomas">0</span>
+        <p class="profile-category">C <span id="neto-tomas">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-tomas" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-tomas">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-tomas"></div>
       </div>
     </div>
 
     <div class="profile-card" id="vicky" data-name="tomi">
-      <img class="profile-img" src="img/Tomi.webp" alt="Jhon">
+      <img class="profile-img" src="img/Tomi.webp" alt="Tomi">
       <div class="profile-info">
         <h2 class="profile-name">Tomi</h2>
-        <p>Categoria: Sub-A</p>
-        <span>Puntos: </span><span id="puntos-tomi">0</span>
+        <p class="profile-category">Sub-A <span id="neto-tomi">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-tomi" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-tomi">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-tomi"></div>
       </div>
     </div>
 
     <div class="profile-card" id="vlady" data-name="vicky">
-      <img class="profile-img" src="img/Vicky.webp" alt="Jhon">
+      <img class="profile-img" src="img/Vicky.webp" alt="Vicky">
       <div class="profile-info">
         <h2 class="profile-name">Vicky</h2>
-        <p>Categoria: B</p>
-        <span>Puntos: </span><span id="puntos-vicky">0</span>
+        <p class="profile-category">B <span id="neto-vicky">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-vicky" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-vicky">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-vicky"></div>
       </div>
     </div>
 
     <div class="profile-card" data-name="vlady">
-      <img class="profile-img" src="img/Vlady.webp" alt="Jhon">
+      <img class="profile-img" src="img/Vlady.webp" alt="Vlady">
       <div class="profile-info">
         <h2 class="profile-name">Vlady</h2>
-        <p>Categoria: A</p>
-        <span>Puntos: </span><span id="puntos-vlady">0</span>
+        <p class="profile-category">A <span id="neto-vlady">(0)</span></p>
+        <span>Puntos: </span><span id="puntos-vlady" class="profile-puntos">0</span>
+        <div class="profile-stats" id="stats-vlady">PG: 00 PP: 00 PJ: 00</div>
+        <div class="profile-virtual" id="virtual-vlady"></div>
       </div>
     </div>
 
@@ -442,58 +539,199 @@
   const archivosJson = [
       'ano/datos/20262.json',
       'ano/datos/20263.json',
-      'ano/datos/20264.json'
+      'ano/datos/20264.json',
+      'ano/datos/20265.json'
   ];
-  let puntosPorJugadorGlobal = {}; // Variable global para almacenar los puntos por jugador
-  async function obtenerPuntosTotalesDeTodosLosArchivos(archivos) {
-    let puntosPorJugador = {};
+  let puntosPorJugadorGlobal = {}; 
+  let statsPorJugadorGlobal = {};
 
-    try {
-        // 1. Cargar todos los archivos JSON en paralelo
-        const promesas = archivos.map(async (archivo) => {
-            const respuesta = await fetch(archivo);
-            if (!respuesta.ok) throw new Error(`No se pudo cargar el archivo: ${archivo}`);
-            return await respuesta.json();
-        });
+  function formatearDosDigitos(num) {
+      return String(num).padStart(2, '0');
+  }
+  async function obtenerEstadisticasGlobales(archivos) {
+      const puntos = {};
+      const stats = {}; // { jugador: { pg: 0, pp: 0, pj: 0 } }
 
-        // Esperar a que se resuelvan todas las peticiones
-        const resultadosArray = await Promise.all(promesas);
+      function asegurarJugador(nombre) {
+          const key = nombre.trim().toLowerCase();
+          if (!(key in puntos)) puntos[key] = 0;
+          if (!stats[key]) stats[key] = { pg: 0, pp: 0, pj: 0 };
+          return key;
+      }
 
-        // 2. Recorrer la estructura de cada JSON cargado
-        resultadosArray.forEach(datosJson => {
-            datosJson.forEach(item => { // Recorre las canchas
-                item.partidas.forEach(partida => { // Recorre cada partida
-                    Object.entries(partida).forEach(([jugador, puntos]) => {
-                        // Opcional: Acumular por jugador sumando todas las fechas
-                        if (!puntosPorJugador[jugador]) {
-                            puntosPorJugador[jugador] = 0;
-                        }
-                        puntosPorJugador[jugador] += puntos;
-                    });
-                });
-            });
-        });
+      try {
+          const promesas = archivos.map(async (archivo) => {
+              const respuesta = await fetch(archivo);
+              if (!respuesta.ok) throw new Error(`No se pudo cargar el archivo: ${archivo}`);
+              return await respuesta.json();
+          });
 
-        console.log("Puntos acumulados por jugador (todas las fechas):", puntosPorJugadorGlobal);
-        puntosPorJugadorGlobal = puntosPorJugador; // Actualiza la variable global
-        //return puntosTotalesGlobales;
-    } catch (error) {
-        console.error("Error al procesar los archivos JSON:", error);
+          const resultadosArray = await Promise.all(promesas);
+
+          resultadosArray.forEach(datosJson => {
+              datosJson.forEach(item => {
+                  item.partidas.forEach(partida => {
+                      const entries = Object.entries(partida);
+
+                      // Normalizar entradas: [jugador, puntos]
+                      const jugadoresPartida = entries.map(([jugadorRaw, ptsRaw]) => ({
+                          jugador: asegurarJugador(jugadorRaw),
+                          pts: Number(ptsRaw || 0)
+                      }));
+
+                      // 3 primeros = Equipo 1 | Siguientes 3 = Equipo 2
+                      const equipo1 = jugadoresPartida.slice(0, 3);
+                      const equipo2 = jugadoresPartida.slice(3, 6);
+
+                      let ptsEquipo1 = 0;
+                      let ptsEquipo2 = 0;
+
+                      equipo1.forEach(({ jugador, pts }) => {
+                          puntos[jugador] += pts;
+                          stats[jugador].pj += 1;
+                          ptsEquipo1 += pts;
+                      });
+
+                      equipo2.forEach(({ jugador, pts }) => {
+                          puntos[jugador] += pts;
+                          stats[jugador].pj += 1;
+                          ptsEquipo2 += pts;
+                      });
+
+                      if (ptsEquipo1 > ptsEquipo2) {
+                          equipo1.forEach(({ jugador }) => stats[jugador].pg += 1);
+                          equipo2.forEach(({ jugador }) => stats[jugador].pp += 1);
+                      } else if (ptsEquipo2 > ptsEquipo1) {
+                          equipo2.forEach(({ jugador }) => stats[jugador].pg += 1);
+                          equipo1.forEach(({ jugador }) => stats[jugador].pp += 1);
+                      }
+                  });
+              });
+          });
+
+          puntosPorJugadorGlobal = puntos;
+          statsPorJugadorGlobal = stats;
+      } catch (error) {
+          console.error("Error al procesar los archivos JSON:", error);
+      }
+  }
+
+  function calcularValorNeto(puntos, pg, pp, pj, maxPuntos = 1) {
+    if (pj === 0) return 0;
+
+    // 1. Eficiencia anotadora por partido (55% máx., asumiendo 3 pts máx. por encuentro)
+    const promedioPuntos = (puntos / (pj * 3)) * 55;
+
+    // 2. Peso por volumen total de canastas respecto al máximo anotador (20% máx.)
+    const volumenPuntos = maxPuntos > 0 ? (puntos / maxPuntos) * 20 : 0;
+
+    // 3. Impacto colectivo por diferencia de victorias y derrotas (25% máx.)
+    const balancePartidos = ((pg - pp) / pj) * 12.5 + 12.5;
+
+    return Math.max(0, promedioPuntos + volumenPuntos + balancePartidos);
     }
-  }
-  function actualizarSpans(equipo) {
-      Object.entries(equipo).forEach(([jugador, puntos]) => {
-          const span = document.getElementById(`puntos-${jugador.toLowerCase()}`);
-          if (span) {
-              span.textContent = puntos; 
-          }
-      });
+
+  /**
+ * Calcula el Valor Neto de todos los jugadores, los ordena de mayor a menor
+ * y asigna exactamente 5 Categorías A, 5 Categorías B y el resto Categoría C.
+ */
+function asignarCategoriasPorCupo(puntosObj, statsObj) {
+    // 1. Calcular el valor neto de cada jugador
+
+    const entradasValidas = Object.entries(statsObj)
+        .filter(([jugador]) => !jugador.toLowerCase().startsWith('extra'))
+        .filter(([jugador]) => !jugador.toLowerCase().startsWith('jugador'));
+
+    const maxPuntos = Math.max(
+        1,
+        ...entradasValidas.map(([jugador]) => puntosObj[jugador.toLowerCase()] || 0)
+    );
+
+    // 1. Calcular el valor neto de cada jugador priorizando canastas
+    const ranking = entradasValidas.map(([jugador, st]) => {
+        const key = jugador.toLowerCase();
+        const pts = puntosObj[key] || 0;
+        const valorNeto = calcularValorNeto(pts, st.pg, st.pp, st.pj, maxPuntos);
+
+        return {
+            jugador: key,
+            pts,
+            pg: st.pg,
+            pp: st.pp,
+            pj: st.pj,
+            valorNeto
+        };
+    });
+
+    // 2. Ordenar de mayor a menor por Valor Neto (desempate por puntos totales)
+    ranking.sort((a, b) => {
+        if (b.valorNeto !== a.valorNeto) return b.valorNeto - a.valorNeto;
+        if (b.pts !== a.pts) return b.pts - a.pts;
+        return b.pg - a.pg;
+    });
+
+    // 3. Asignar categoría según el puesto en el ranking (5 A, 5 B, resto C)
+    const resultado = {};
+    ranking.forEach((item, index) => {
+        let categoria = 'C';
+        if (index < 5) {
+            categoria = 'A';
+        } else if (index < 10) {
+            categoria = 'B';
+        }
+
+        resultado[item.jugador] = {
+            ...item,
+            categoria,
+            puesto: index + 1
+        };
+    });
+
+    return resultado;
+}
+
+  function actualizarSpans(puntosObj, statsObj) {  
+    const jugadoresClasificados = asignarCategoriasPorCupo(puntosObj, statsObj);   
+
+      
+      Object.values(jugadoresClasificados).forEach((datos) => {
+
+        const { jugador, pts, pg, pp, pj, valorNeto, categoria } = datos;
+
+        const spanPuntos = document.getElementById(`puntos-${jugador}`);
+        if (spanPuntos) {
+            spanPuntos.textContent = pts;
+        }
+
+        const divStats = document.getElementById(`stats-${jugador}`);
+        if (divStats) {
+            divStats.innerHTML = `
+            <span class="data1">${formatearDosDigitos(pg)}</span> / <span class="data2">${formatearDosDigitos(pp)}</span> / <span class="data3">${formatearDosDigitos(pj)}</span>`;
+        }
+
+        
+
+        const divNeto = document.getElementById(`neto-${jugador}`);
+        if (divNeto) {
+            divNeto.textContent = `(${valorNeto.toFixed(2)})`;
+
+            const divVirtual = document.getElementById(`virtual-${jugador}`);
+            if (divVirtual) {
+                divVirtual.textContent = `virtual: ${categoria}`;
+            }
+
+        }
+        console.log(`${categoria} - ${jugador}(${pts}) [${valorNeto.toFixed(2)}] ${formatearDosDigitos(pg)}/${formatearDosDigitos(pp)}/${formatearDosDigitos(pj)} `);
+
+
+        
+
+    });
   }
 
-  // Ejecutar la función
   document.addEventListener('DOMContentLoaded', async () => {
-      await obtenerPuntosTotalesDeTodosLosArchivos(archivosJson);
-      actualizarSpans(puntosPorJugadorGlobal);
+      await obtenerEstadisticasGlobales(archivosJson);
+      actualizarSpans(puntosPorJugadorGlobal, statsPorJugadorGlobal);
   });
 
 
@@ -503,7 +741,6 @@
         const script = document.createElement('script');
         script.src = 'menu/menu.js?v=' + Date.now();
         script.type = 'text/javascript';
-        // Opcional: añade defer o async si necesitas que no bloquee el renderizado
         script.defer = true;   
         document.head.appendChild(script);
 
