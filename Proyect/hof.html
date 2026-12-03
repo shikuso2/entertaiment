@@ -28,6 +28,7 @@
             color: white;
         }       
         .cara {
+            display: block;
             width: 100%;
             background: linear-gradient(180deg, #161a22a6 0%, #0d0e12 100%);
             border: 2px solid #3d4352;
@@ -196,6 +197,34 @@
             z-index: 4;
             filter: drop-shadow(0 0 0px #ffd700) drop-shadow(0 0 6px #b8860b);
         }
+        .TabsHof {
+            margin: 25px auto 15px auto;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        .TabsHof a {
+            color: #e2e8f0;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 6px 12px;
+            border-radius: 4px;
+            background: linear-gradient(180deg, #161a22a6 0%, #0d0e12 100%);
+            border: 2px solid #3d4352;
+            transition: background-color 0.3s ease, color 0.3s ease;
+            cursor: pointer;
+        }
+        .l-1{
+            background: #FFD700 !important;
+        }
+        .l-2{
+            background: #C0C0C0 !important;
+        }
+        .l-3{
+            background: #CD7F32 !important;
+        }
         @media (max-width: 600px) {
             .hof-titulo { font-size: 1.8rem; letter-spacing: 2px; }
             .titulo-campeones { font-size: 1.4rem; }
@@ -205,27 +234,115 @@
             .jugador-box.mvp{height: 228px;}
             .jugadores-container{gap: 0px;}
         }
+        #hof-anotadores {
+            display: none;
+        }
     </style>
 </head>
 <body>
-    <menu>
-        <div class="submenu">
-            <li><a href="ano/2026-2.html">2026-2</a></li>
-            <li><a href="#">2026-3</a></li>
-            <li><a href="ano/2026-4.html">2026-4</a></li>
-        </div>
-        <div class="menu">
-            <li><a href="index.html">INICIO</a></li>
-            <li><a href="participantes.html">participantes</a></li>
-            <li><a id="alternar">AÑO</a></li>
-            <li><a href="hof.html">HoF</a></li>
-        </div>
-    </menu>
+   
 
     <div class="cuerpo">
         <h1 class="hof-titulo">Hall of Fame</h1>
+        <div class="TabsHof">
+            <a onclick="toggleCara('hof-campeones')">Campeones</a>
+            <a onclick="toggleCara('hof-anotadores')">Anotadores</a>
+            
+        </div>
+        <div class="cara" id="hof-anotadores">      
+            <div class="hof-subtitulo">Edición: Torneo 2026</div>
 
-        <div class="cara">      
+            <div class="escenario-podio"> 
+                <div class="jugadores-container">
+                    <div class="jugador-box">
+                        <img src="img/Juan.webp" alt="Elite Champion" class="jugador-img">
+                    </div>
+                    <div class="jugador-box mvp">
+                        <img src="img/Jorge.webp" alt="MVP" class="jugador-img">
+                    </div>
+                    <div class="jugador-box">
+                        <img src="img/Tomi.webp" alt="Rising Star" class="jugador-img">
+                    </div>
+                </div>
+                <div class="gradas-podio">
+                    <div class="escalon lateral">
+                        <span class="badge-tag l-2">2° lugar</span>
+                    </div>
+                    <div class="escalon centro">
+                        <span class="badge-tag l-1">1° lugar</span>
+                    </div>
+                    <div class="escalon lateral">
+                        <span class="badge-tag l-3">3° lugar</span>
+                    </div>
+                </div>
+                <div class="base-podio">
+                    <div class="titulo-campeones">Mejores jugadores 2026-4</div>
+                    
+                </div>
+            </div>
+
+            <div class="escenario-podio"> 
+                <div class="jugadores-container">
+                    <div class="jugador-box">
+                        <img src="img/Jorge.webp" alt="Elite Champion" class="jugador-img">
+                    </div>
+                    <div class="jugador-box mvp">
+                        <img src="img/Luis.webp" alt="MVP" class="jugador-img">
+                    </div>
+                    <div class="jugador-box">
+                        <img src="img/Vlady.webp" alt="Rising Star" class="jugador-img">
+                    </div>
+                </div>
+                <div class="gradas-podio">
+                    <div class="escalon lateral">
+                        <span class="badge-tag l-2">2° lugar</span>
+                    </div>
+                    <div class="escalon centro">
+                        <span class="badge-tag l-1">1° lugar</span>
+                    </div>
+                    <div class="escalon lateral">
+                        <span class="badge-tag l-3">3° lugar</span>
+                    </div>
+                </div>
+                <div class="base-podio">
+                    <div class="titulo-campeones">Mejores jugadores 2026-3</div>
+                    
+                </div>
+            </div>
+
+            <div class="escenario-podio"> 
+                <div class="jugadores-container">
+                    <div class="jugador-box">
+                        <img src="img/Jorge.webp" alt="Elite Champion" class="jugador-img">
+                    </div>
+                    <div class="jugador-box mvp">
+                        <img src="img/Vlady.webp" alt="MVP" class="jugador-img">
+                    </div>
+                    <div class="jugador-box">
+                        <img src="img/Matias.webp" alt="Rising Star" class="jugador-img">
+                    </div>
+                </div>
+                <div class="gradas-podio">
+                    <div class="escalon lateral">
+                        <span class="badge-tag l-2">2° lugar</span>
+                    </div>
+                    <div class="escalon centro">
+                        <span class="badge-tag l-1">1° lugar</span>
+                    </div>
+                    <div class="escalon lateral">
+                        <span class="badge-tag l-3">3° lugar</span>
+                    </div>
+                </div>
+                <div class="base-podio">
+                    <div class="titulo-campeones">Mejores jugadores 2026-2</div>
+                    
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="cara" id="hof-campeones">      
             <div class="hof-subtitulo">Edición: Torneo 2026</div>
 
             <div class="escenario-podio"> 
@@ -363,10 +480,28 @@
     </div>
 
     <script>
-        document.getElementById('alternar').addEventListener('click', () => {
-            const submenu = document.querySelector('.submenu');
-            submenu.style.display = (submenu.style.display === 'grid') ? 'none' : 'grid';
-        });
+        function toggleCara(cara) {
+            const domcara = document.querySelector('#'+cara);
+            const caras = document.querySelectorAll('.cara');
+
+            if (!domcara) return;
+            const estaOculto = window.getComputedStyle(domcara).display === 'none';
+
+            caras.forEach(c => {
+                c.style.display = 'none';
+            });
+            domcara.style.display =  'block' ;
+        }
+
+        /////////////////////////////////////////////////////////////////////
+        // CARGA DE DEPENDENCIAS ////////////////////////////////////////////
+        /////////////////////////////////////////////////////////////////////    
+        const script = document.createElement('script');
+        script.src = 'menu/menu.js?v=' + Date.now();
+        script.type = 'text/javascript';
+        // Opcional: añade defer o async si necesitas que no bloquee el renderizado
+        script.defer = true;   
+        document.head.appendChild(script);
     </script>
 </body>
 </html>
