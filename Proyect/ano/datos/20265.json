@@ -2,27 +2,27 @@
     {
         "cancha": "1",
         "partidas":[
-            { "jugador7": 0, "jugador8": 0, "jugador9": 0, "jugador1":0,"jugador2":0,"jugador3":0 },
-            { "jugador1":0,"jugador2":0,"jugador3":0, "jugador4":0,"jugador5":0,"jugador6":0 },
-            { "jugador4":0,"jugador5":0,"jugador6":0, "jugador13":0,"jugador14":0,"jugador15":0 },
-            { "jugador10": 0, "jugador11": 0, "jugador12": 0, "jugador4":0,"jugador5":0,"jugador6":0 },
-            { "jugador4":0,"jugador5":0,"jugador6":0, "jugador7":0,"jugador8":0,"jugador9":0 },
-            { "jugador13":0,"jugador14":0,"jugador15":0,"jugador10": 0, "jugador11": 0, "jugador12": 0 },
-            { "jugador7": 0, "jugador8": 0, "jugador9": 0,"jugador10":0,"jugador11":0,"jugador12":0 },
-            { "jugador10": 0, "jugador11": 0, "jugador12": 0,"jugador1":0,"jugador2":0,"jugador3":0 },
-            { "jugador13":0,"jugador14":0,"jugador15":0,"jugador7":0,"jugador8":0,"jugador9":0 },
-            { "jugador1":0,"jugador2":0,"jugador3":0,"jugador13":0,"jugador14":0,"jugador15":0 },
+            { "juan": 0, "jhon": 0, "erika": 0, "tomi":0,"joel":0,"vicky":0 },
+            { "tomi":0,"joel":0,"vicky":0, "vlady":0,"pablo":0,"edith":0 },
+            { "vlady":0,"pablo":0,"edith":0, "matias":0,"aldo":0,"milen":0 },
+            { "luis": 0, "santiago": 0, "lili": 0, "vlady":0,"pablo":0,"edith":0 },
+            { "vlady":0,"pablo":0,"edith":0, "juan":0,"jhon":0,"erika":0 },
+            { "matias":0,"aldo":0,"milen":0,"luis": 0, "santiago": 0, "lili": 0 },
+            { "juan": 0, "jhon": 0, "erika": 0,"luis":0,"santiago":0,"lili":0 },
+            { "luis": 0, "santiago": 0, "lili": 0,"tomi":0,"joel":0,"vicky":0 },
+            { "matias":0,"aldo":0,"milen":0,"juan":0,"jhon":0,"erika":0 },
+            { "tomi":0,"joel":0,"vicky":0,"matias":0,"aldo":0,"milen":0 },
 
-            { "jugador10": 0, "jugador11": 0, "jugador12": 0, "jugador13":0,"jugador14":0,"jugador15":0 },
-	        { "jugador10":0,"jugador11":0,"jugador12":0, "jugador7": 0, "jugador8": 0, "jugador9": 0 },            
-            { "jugador1":0,"jugador2":0,"jugador3":0, "jugador10": 0, "jugador11": 0, "jugador12": 0 },            
-            { "jugador7":0,"jugador8":0,"jugador9":0, "jugador13":0,"jugador14":0,"jugador15":0 },            
-            { "jugador13":0,"jugador14":0,"jugador15":0, "jugador1":0,"jugador2":0,"jugador3":0 },
-            { "jugador1":0,"jugador2":0,"jugador3":0,"jugador7":0,"jugador8":0,"jugador9":0 },        
-            { "jugador4":0,"jugador5":0,"jugador6":0,"jugador1":0,"jugador2":0,"jugador3":0 },            
-            { "jugador13":0,"jugador14":0,"jugador15":0,"jugador4":0,"jugador5":0,"jugador6":0 },            
-            { "jugador4":0,"jugador5":0,"jugador6":0,"jugador10": 0, "jugador11": 0, "jugador12": 0 },            
-            { "jugador7":0,"jugador8":0,"jugador9":0,"jugador4":0,"jugador5":0,"jugador6":0 }
+            { "luis": 0, "santiago": 0, "lili": 0, "matias":0,"aldo":0,"milen":0 },
+	        { "luis":0,"santiago":0,"lili":0, "juan": 0, "jhon": 0, "erika": 0 },            
+            { "tomi":0,"joel":0,"vicky":0, "luis": 0, "santiago": 0, "lili": 0 },            
+            { "juan":0,"jhon":0,"erika":0, "matias":0,"aldo":0,"milen":0 },            
+            { "matias":0,"aldo":0,"milen":0, "tomi":0,"joel":0,"vicky":0 },
+            { "tomi":0,"joel":0,"vicky":0,"juan":0,"jhon":0,"erika":0 },        
+            { "vlady":0,"pablo":0,"edith":0,"tomi":0,"joel":0,"vicky":0 },            
+            { "matias":0,"aldo":0,"milen":0,"vlady":0,"pablo":0,"edith":0 },            
+            { "vlady":0,"pablo":0,"edith":0,"luis": 0, "santiago": 0, "lili": 0 },            
+            { "juan":0,"jhon":0,"erika":0,"vlady":0,"pablo":0,"edith":0 }
                         
         ]
     }
